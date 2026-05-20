@@ -1,0 +1,29 @@
+# Java compiled output
+target/
+*.class
+*.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets (NEVER commit these)
+.env
+*.env.local
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Test JSON files
+*.json
+!package.json
